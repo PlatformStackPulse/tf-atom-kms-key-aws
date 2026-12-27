@@ -27,7 +27,7 @@ Terraform atom that provisions a customer-managed AWS KMS encryption key with [t
 
 ```hcl
 module "kms_key" {
-  source = "git::https://github.com/PlatformStackPulse/tf-atom-kms-key-aws.git?ref=v1.0.0"
+  source = "git::https://github.com/PlatformStackPulse/tf-atom-kms-key-aws.git?ref=v1.1.0"
 
   # tf-label context (naming + tagging)
   namespace = "eg"
